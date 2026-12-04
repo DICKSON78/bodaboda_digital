@@ -12,24 +12,6 @@
   Fast, safe, and transparent transportation solution for Dodoma city
 </p>
 
-## Table of Contents
-
-- [About](#about)
-- [Features](#features)
-- [Technology Stack](#technology-stack)
-- [Prerequisites](#prerequisites)
-- [Installation](#installation)
-- [Configuration](#configuration)
-- [Database Setup](#database-setup)
-- [Running the Application](#running-the-application)
-- [Project Structure](#project-structure)
-- [User Roles](#user-roles)
-- [API Documentation](#api-documentation)
-- [Testing](#testing)
-- [Deployment](#deployment)
-- [Contributing](#contributing)
-- [License](#license)
-
 ## About
 
 BodaBoda Digital is a comprehensive motorcycle ride-hailing platform specifically designed for Dodoma, Tanzania. The platform connects passengers with verified motorcycle riders, providing safe, affordable, and reliable transportation services across the city.
